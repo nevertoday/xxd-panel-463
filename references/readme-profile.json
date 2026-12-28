@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 463｜Warm-Grey Negative: keeps the photograph above and reduces the core subject below to hard-edged geometric fragments on a warm light-grey ground, keeping only top planes, openings and shadows, so the ground completes the volumes by figure-ground reversal, with no side faces and no outer contour. One hue, the photograph's most dominant, changes with the photograph and sits in two vivid values on that high-key ground, quiet and crisp. One vertical high point and a low horizontal cluster balance asymmetrically as a small central group, wide margins, nothing touching the edge, empty space larger than the shapes, nothing decorative and no lettering. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-463 or asks for a monochrome geometric flat, figure-ground volume, warm grey ground or two-value negative form from a photo.",
-  "short_description": "暖灰负形：把照片主体收成暖灰底上的单色几何碎片，靠底色补全体积",
+  "short_description": "单色几何簇·图底反转·素白瓷板画：把照片主体收成暖灰底上的单色几何碎片，靠底色补全体积",
   "zh-CN": {
-    "name": "暖灰负形",
+    "name": "单色几何簇·图底反转·素白瓷板画",
+    "old_name": "暖灰负形",
+    "open": "几块亮色片，往素底正中间一摆。外框一笔没勾，东西自己就显出形来了。",
+    "points": [
+      {
+        "title": "能上手摆弄的纸盆栽",
+        "text": "两盆芦荟那张，肉叶换成鲜绿尖片。大盆就画了深绿盆口和浅绿斜影，最左边那块盆壁空着没涂。素底自己补成了盆身，整盆像硬卡纸折的，轻轻巧巧。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "用绿叶抠出鸟身",
+        "text": "睡莲白鹭那张，色块边沿光滑，没带笔触。绿叶聚在中央涂成实色，四周和白鹭身子都空着。实色绿叶围出空白，素底直接当白羽，不勾边也能撑出身形。",
+        "sample": "sample-04.png"
+      }
+    ],
+    "trick": "两样东西各有分工：深浅两阶纯色块负责抢眼，画顶面和暗部。暖灰白底配斜投影托底，借图底反转把底色当成物体表面。写提示词时定一种主色，要求不勾边、收在中央一小簇就行。",
+    "trick_prompt": "暖灰白底单色几何扁平插画，硬边平涂，不勾外轮廓，只留顶面与暗部并配斜轴侧投影；取单色深浅两阶，收成中央一小簇，无文字。",
+    "when": "轮廓利落、主色明确的照片：晴空飞鸟、池塘水鸟，或一盆绿植。",
     "tagline": "把照片主体收成暖灰底上的单色几何碎片，靠底色补全体积。",
     "look": "上半留着原照片，主体、空间结构和真实光影都在，这里不加字。下半把核心主体和空间结构收成暖浅灰底上的单色几何碎片，只留顶面、开口和暗部，硬边平涂、剪裁干净，按斜向的轴测来摆，不画立面，也不勾外轮廓，底色借图底反转把缺掉的体积补上。色相只取照片里最主导的颜色，随照片而变，高调的底上压着这一色拉开的浓淡，明度对比强，看着安静、清冽。整组图形收成画面中央的小簇，竖向高点配着低矮的横块，左右不对称，页边都宽，图形不碰边，空白明显多于图形，空白里不加装饰，也不写任何字。",
     "traits": [
